@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-netlify-functions",
+  "version": "1.0.0",
+  "description": "Backend API as Netlify Functions",
+  "dependencies": {
+    "mongoose": "^7.0.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "dotenv": "^16.0.3"
+  }
+}
